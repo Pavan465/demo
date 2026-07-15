@@ -3,6 +3,7 @@
 void main()
 {
 
+printf("good morning..\n");
 printf("hello world..\n");
 
 }
